@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="290" viewBox="0 0 1200 290" role="img" aria-label="Dhaka Tesla Pool, secure ride pooling platform">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#092a24"/><stop offset="1" stop-color="#155c4a"/></linearGradient></defs>
+<rect width="1200" height="290" rx="18" fill="url(#bg)"/>
+<g opacity=".16" fill="none" stroke="#77d7ab" stroke-width="2"><path d="M735 40H1190M735 90H1190M735 140H1190M735 190H1190M735 240H1190"/><path d="M780 0V290M860 0V290M940 0V290M1020 0V290M1100 0V290"/></g>
+<path d="M760 222C825 222 818 106 918 106C1018 106 1001 198 1080 198" fill="none" stroke="#56c99b" stroke-width="7" stroke-linecap="round" stroke-dasharray="13 14"/>
+<circle cx="761" cy="222" r="15" fill="#d5fae9"/><circle cx="918" cy="106" r="15" fill="#d5fae9"/><circle cx="1080" cy="198" r="15" fill="#d5fae9"/>
+<g fill="#0c4031"><circle cx="761" cy="222" r="7"/><circle cx="918" cy="106" r="7"/><circle cx="1080" cy="198" r="7"/></g>
+<rect x="51" y="53" width="6" height="179" rx="3" fill="#73f0bb"/>
+<g font-family="Arial,Helvetica,sans-serif"><text x="81" y="82" fill="#86efc5" font-size="18" letter-spacing="3">FULL-STACK ENGINEERING / RIDE POOLING</text><text x="81" y="147" fill="white" font-size="55" font-weight="700">Dhaka Tesla Pool</text><text x="81" y="192" fill="#c6f6df" font-size="26">Share a seat. Split the fare.</text><text x="81" y="231" fill="#d2e9e0" font-size="19">React · TypeScript · Express · PostgreSQL · Docker</text></g>
+</svg>

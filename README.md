@@ -1,8 +1,42 @@
+<div align="center">
+
+<img src="docs/portfolio/banner.svg" alt="Dhaka Tesla Pool — full-stack ride pooling platform" width="100%" />
+
 # Dhaka Tesla Pool
 
-Share a seat. Split the fare. Survive Dhaka traffic.
+**A full-stack, role-based ride-pooling platform with deterministic seat allocation and concurrency-safe PostgreSQL transactions.**
 
-Nusrat and Rafiq can request overlapping Banani trips and share Jashim's three-passenger-seat Bullet. The system allocates compatible requests without overbooking; Jashim decides when to accept and run a trip. Each passenger sees only their own state, estimate and accepted fare. Shirin can take the third seat, or wait when Bullet is full. This is the verified `release/v1.0.0` submission state, cut from the validated `pre-release` branch after the final release checks.
+![React](https://img.shields.io/badge/Frontend-React%20%2B%20TypeScript-087EA4?style=flat-square&logo=react&logoColor=white)
+![API](https://img.shields.io/badge/API-Node.js%20%2B%20Express-26734D?style=flat-square&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL%2017-336791?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Deployment-Docker%20%2B%20Render-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Tests](https://img.shields.io/badge/Local%20tests-40%2F40%20passed-238636?style=flat-square)
+
+**[Live Application](https://dhaka-tesla-pool-web-hgpv.onrender.com) · [Demo Video](https://drive.google.com/file/d/138VcAjl0Etc0CaW-xbRDiLKtk6fKETS0/view?usp=drivesdk) · [Architecture](#architecture-and-data) · [Features](#what-works) · [Run Locally](#start-migrate-and-seed) · [Tests](#tests-and-concurrency)**
+
+</div>
+
+## Project Overview
+
+**The problem:** Ride-sharing systems need to handle overlapping passenger requests, limited vehicle capacity, role-specific actions, and fare consistency—even when multiple customers book concurrently.
+
+**The solution:** Dhaka Tesla Pool is an MVP for two supported Banani routes. Passengers can request 1–3 seats and view their own trip and fare history; the driver controls acceptance and trip progression. A deterministic matching workflow, server-owned state transitions, and PostgreSQL row-level locks ensure that the seeded three-seat vehicle is not overbooked.
+
+| Engineering highlight | Documented implementation |
+| :--- | :--- |
+| **Concurrency-safe pooling** | Transactional vehicle → pool → request locks and fresh seat counts |
+| **Authentication & authorization** | Argon2id, server-backed HttpOnly sessions and role-scoped routes |
+| **Predictable fare calculation** | Integer poysha arithmetic, 20% zone-charge pooling discount when applicable, immutable accepted snapshots |
+| **Documented local verification** | **40/40 tests passed**: 31 API/PostgreSQL + 9 frontend; user-provided test evidence |
+| **Deployment** | React/Nginx frontend, Express API, PostgreSQL on Render |
+
+> **Scope:** A focused demonstration MVP, not a commercial ride-hailing service. The product does not implement GPS navigation, real-time location tracking, payment processing, or arbitrary city-wide routes.
+
+## Application Preview
+
+<img src="docs/portfolio/signin.webp" alt="Dhaka Tesla Pool live sign-in page with Share a seat. Split the fare. introductory message" width="100%" />
+
+*Sign-in screen supplied from the running application. Additional passenger and driver workflow screenshots are available further below.*
 
 ## 🌐 Live Deployment
 
